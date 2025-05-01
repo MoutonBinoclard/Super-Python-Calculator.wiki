@@ -1,0 +1,1 @@
+All the lexics you need to know to create a color theme
