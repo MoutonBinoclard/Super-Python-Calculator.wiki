@@ -6,9 +6,7 @@ To add a logo, first, create a png file with the logo you want to add. Then you'
 Then, open the SPC.py file and locate this line:
 ```python
 logo=True
-
 logo_path = "SPC_logo/pvp_arena_solo.png"
-
 zoom_logo=0.16
 ```
 And change the logo_path to the name of your logo.
