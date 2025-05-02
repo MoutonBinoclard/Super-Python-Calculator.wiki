@@ -51,7 +51,7 @@ I will now tell you, in a CS, what terms correspond to what element !
 | top_text_color | Text color for the first line |
 | text_color | Text color for the other cells |
 
-# How to search for a color 
+## How to search for a color 
 here is an exemple of one line:
 ```json
 "background_color": "#ff52ff",
@@ -63,8 +63,9 @@ The color is in the hex format, here is how it works:
     - The first two are for the red color (from 00 to ff)
     - The second two are for the green color (from 00 to ff)
     - The last two are for the blue color (from 00 to ff)
+- So this background color is a lot or red, a bit of green and a lot of blue, it's PINK !
 
 But don't worry, this was just for the culture, to search for a color, you can use any color picker, [like this one](https://g.co/kgs/PXDN8tz)
 
-# How to select it in SPC
+## How to select it in SPC
 Explain what line and such things
