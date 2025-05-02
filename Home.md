@@ -8,6 +8,6 @@ Here is the advancement of the wiki:
 | Color schemes | Finished |
 | Scoring systems | Finished |
 | Add logo, date and font | Finished |
-| Create new round | Page not created |
+| Create new round | Finished |
 | First run of the script | Page not created |
 | Troubleshoot errors | Page not created |
