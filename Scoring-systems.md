@@ -140,3 +140,14 @@ def placement_points(placement, kills, total_players)
 Here last gain 0 point, and for each rank passed, you gain 2 points
 
 ## Masterkill function
+
+The last function to understand is the masterkill one. Simply explain, it's a bonus you can award to player if someone (or more) has the most kill in a game. Here is one exemple
+
+```python
+def masterkill(presence_de_masterkill, kills, total_players):
+    if presence_de_masterkill :
+        return 3
+    else :
+        return 0
+```
+In the instance, if you have the masterkill, you gain 3 bonus point
