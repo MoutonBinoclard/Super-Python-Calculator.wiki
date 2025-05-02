@@ -52,7 +52,19 @@ I will now tell you, in a CS, what terms correspond to what element !
 | text_color | Text color for the other cells |
 
 # How to search for a color 
-Explain hex code
+here is an exemple of one line:
+```json
+"background_color": "#ff52ff",
+```
+As you can see, the first part is what the element is, and the second is the color associated with it.  
+The color is in the hex format, here is how it works:
+- Firstly there is a # that tells the program that the color is in hex format
+- Then there are 6 characters, each two characters represent a color:
+    - The first two are for the red color (from 00 to ff)
+    - The second two are for the green color (from 00 to ff)
+    - The last two are for the blue color (from 00 to ff)
+
+But don't worry, this was just for the culture, to search for a color, you can use any color picker, [like this one](https://g.co/kgs/PXDN8tz)
 
 # How to select it in SPC
 Explain what line and such things
