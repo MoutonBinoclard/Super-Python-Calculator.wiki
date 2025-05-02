@@ -9,5 +9,5 @@ Here is the advancement of the wiki:
 | Scoring systems | Finished |
 | Add logo, date and font | Finished |
 | Create new round | Finished |
-| First run of the script | Page not created |
+| First run of the script | Finished |
 | Troubleshoot errors | Page not created |
