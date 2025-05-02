@@ -101,6 +101,42 @@ Btw, this one is really dumb... Using an exponential for kills, REALLY ???
 Anyway, I think there is enough example to make a great kill function here.
 
 ## Placement points function
+And after the kills function, we need to talk about the placement points ! This one is pretty easy since it's very similar to a kill_points function.  
 
+So instead of explaining how python works, check this by yourself, I'll give some exemples of what works and give basic structures.
+
+```python
+def placement_points(placement, kills, total_players)
+
+    # This is the important line
+    if placement ==0 or placement ==-1:
+        return 0
+    
+    else :
+        if placement = 1:
+            return 10
+        elif placement = 2:
+            return 8
+        elif placement = 3:
+            return 6
+        elif 4 <= placement <= 7:
+            return 5
+        else :
+            return 0
+```
+For this function it's : 10 points for being first, 8 for second and 6 for third. If you're between 4 and 7 included, you gain 5 points. Else you gain nothing.  
+
+You can also use affine function
+```python
+def placement_points(placement, kills, total_players)
+
+    # This is the important line
+    if placement ==0 or placement ==-1:
+        return 0
+    
+    else :
+        return (total_players - placement)*2
+```
+Here last gain 0 points, and for each rank passed, you gain 2 points
 
 ## Masterkill function
