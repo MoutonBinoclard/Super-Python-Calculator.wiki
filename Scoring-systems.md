@@ -137,6 +137,6 @@ def placement_points(placement, kills, total_players)
     else :
         return (total_players - placement)*2
 ```
-Here last gain 0 points, and for each rank passed, you gain 2 points
+Here last gain 0 point, and for each rank passed, you gain 2 points
 
 ## Masterkill function
