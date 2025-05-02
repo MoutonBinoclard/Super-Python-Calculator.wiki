@@ -53,6 +53,52 @@ Now we will explain how to create each function more in detail.
 
 ## Kill points function
 
+A kill function define how kills award points
+It can be linear :
+```python
+def kill_points(placement, kills, total_players):
+    
+    # This is the important line
+    if placement ==0 or placement ==-1:
+        return 0
+    
+    # This is the linear part
+    else :
+        return 2*kills
+```
+Here for the players, each kill gives 2 points  
+
+Or we can go a bit different
+```python
+def kill_points(placement, kills, total_players):
+    
+    # This is the important line
+    if placement ==0 or placement ==-1:
+        return 0
+    
+    else:
+        if 0 <= kills <= 4:
+            return kills # it is the same as writting kills*1
+        else :
+            reutrn 4
+```
+Here, the first 4 kills award 1 points each, then you can't have more points  
+
+You can also use crazy mathematics function !
+```python
+import math
+def kill_points(placement, kills, total_players):
+    
+    # This is the important line
+    if placement ==0 or placement ==-1:
+        return 0
+    
+    else:
+        return math.exp(kills)-1
+```
+Btw, this one is really dumb... Using an exponential for kills, REALLY ???  
+
+Anyway, I think there is enough example to make a great kill function here.
 
 ## Placement points function
 
