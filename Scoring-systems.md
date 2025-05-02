@@ -21,13 +21,40 @@ And for the points awarded for kill, it can be something like this :
 The goal of this page is to let you learn how you can create and use one
 
 ## How to create a new one
-create a python file
+Each scoring system are stored in a python file in the "SPC_scoring" folder. If you want to create a new one, you can copy one of the existing one and modify it or you can go crazy and start from scratch.  
+&nbsp;  
+Each scoring system must contain the following functions:
 
-## Placement points
-placement
+```python
+def kill_points(placement, kills, total_players):
+    # Define how kills award 
 
-## Kill points
-kill
+def placement_points(placement, kills, total_players):
+    # Define how placement awards points
 
-## Masterkill
-how is it detected
+def masterkill(presence_de_masterkill, kills, total_players):
+    # Define how many points the Masterkill awards
+    # presence_de_masterkill is a boolean that tell if there is masterkill
+```
+
+AND ALL THE FUNCTION SHOULD HAVE THIS LINE BEFORE ANYTHING ELSE:
+```python
+def function(blabla, blablabla, bla):
+    if placement == 0 or placement == -1:
+        return 0
+
+    else :
+        #Then you can write the code
+```
+This line is to ignore banned, absents or spectators players.
+(And these players are either positionned 0 or -1)  
+&nbsp;
+Now we will explain how to create each function more in detail.
+
+## Kill points function
+
+
+## Placement points function
+
+
+## Masterkill function
