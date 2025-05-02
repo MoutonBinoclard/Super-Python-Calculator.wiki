@@ -6,7 +6,7 @@ Here is the advancement of the wiki:
 | --- | --- |
 | Home | Not done |
 | Color schemes | Finished |
-| Scoring systems | In progress (Intro done) |
+| Scoring systems | Finished |
 | Add logo, date and font | Page not created |
 | Create new round | Page not created |
 | First run of the script | Page not created |
