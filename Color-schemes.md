@@ -4,7 +4,7 @@ A color scheme is a file that contains what colors SPC need to use. It can go fr
 ## Create a new CS
 Firstly go to the folder named "SPC_color_schemes", right there you'll see some JSON file, each one containing one color scheme. Now the best thing is to duplicate one, change the name to something you like (and that doesn't contain any space), and then... You can open it and change the colors with whatever you want !
 
-## Meaning for all the terms in the file
+## Meaning for all the terms
 I will now tell you, in a CS, what terms correspond to what element !
 
 | Name                | Correspondance     |
@@ -67,5 +67,21 @@ The color is in the hex format, here is how it works:
 
 But don't worry, this was just for the culture, to search for a color, you can use any color picker, [like this one](https://g.co/kgs/PXDN8tz)
 
-## How to select it in SPC
-Explain what line and such things
+## Use the color scheme of your choice
+Now that you created your own CS (Or you just one to use an existing one), you need to tell SPC to use it. How the hell do you do that ? Well it's easy ! First locate this line in the SPC.py file:
+```python
+'CHANGE THE STYLE'
+
+# You can change the colors of the graph by modifying the values in the file "SPC_colors_config.json".
+color_scheme = "SPC_color_schemes/pvp_arena_solo.json"
+```
+Here you need to change the name of the file to the one you created (or the one you want to use). So here, instead of
+```python
+color_scheme = "SPC_color_schemes/pvp_arena_solo.json"
+```
+you can put:
+```python
+color_scheme = "SPC_color_schemes/my_own_color_scheme.json"
+```
+
+And now you can run SPC and it will use your color scheme !
