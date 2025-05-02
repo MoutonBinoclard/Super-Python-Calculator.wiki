@@ -151,3 +151,29 @@ def masterkill(presence_de_masterkill, kills, total_players):
         return 0
 ```
 In the instance, if you have the masterkill, you gain 3 bonus point
+
+## Choose the scoring system in SPC
+
+Now that you have created a scoring system, you'll need to tell SPC to use it.
+To do that, you need to locate this line in the SPC.py file:
+```python
+'MODIFY THE SCORING SYSTEM'
+
+# To adjust the scoring system, update the function definitions in the Python preset file.
+# When team mode is active, kills represent the total kills achieved by the player's team.
+
+# Type the name of the file containing the scoring system you want to use:
+# (The file must be in the SPC_scoring_presets folder.)
+
+from SPC_scoring.pvp_arena_solo import kill_points, placement_points, masterkill
+```
+And then, you just need to change the name of the file to the one you created.
+Instead of:
+```python
+from SPC_scoring.pvp_arena_solo import kill_points, placement_points, masterkill
+```
+You can put:
+```python
+from SPC_scoring.my_own_scoring_system import kill_points, placement_points, masterkill
+```
+And now, you can run SPC and it will use your scoring system !
