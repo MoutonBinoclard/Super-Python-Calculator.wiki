@@ -38,3 +38,23 @@ To display the current date, just put True or False in this line in the SPC.py f
 ```python
 date=True
 ```
+
+## Change the font used
+
+To customize the font used in the graphs:
+
+1. Navigate to the `SPC_fonts` folder.
+2. Add your custom font file (e.g., `MyCustomFont.ttf`) to this folder.
+3. Open `Super.Python.Calculator.py`.
+4. Locate the following lines:
+   ```python
+   add_custom_fonts = True
+   font_path = "SPC_fonts/Rubik.ttf"
+   ```
+5. Replace `"SPC_fonts/Rubik.ttf"` with the path to your custom font file. For example:
+   ```python
+   font_path = "SPC_fonts/MyCustomFont.ttf"
+   ```
+6. Save the changes and run the program.
+
+The updated font will be applied globally to all graphs the next time you run the program.
