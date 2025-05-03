@@ -43,18 +43,11 @@ date=True
 
 To customize the font used in the graphs:
 
-1. Navigate to the `SPC_fonts` folder.
-2. Add your custom font file (e.g., `MyCustomFont.ttf`) to this folder.
-3. Open `Super.Python.Calculator.py`.
-4. Locate the following lines:
-   ```python
-   add_custom_fonts = True
-   font_path = "SPC_fonts/Rubik.ttf"
-   ```
-5. Replace `"SPC_fonts/Rubik.ttf"` with the path to your custom font file. For example:
-   ```python
-   font_path = "SPC_fonts/MyCustomFont.ttf"
-   ```
-6. Save the changes and run the program.
-
-The updated font will be applied globally to all graphs the next time you run the program.
+1. First download any font you want to use and install it on your system. To do so correctly, right-click on the font file and select "Install for all users".
+2. Then, open the SPC.py file and locate this line:
+```python
+add_custom_fonts = True
+custom_font = fm.FontProperties(fname=r"C:\Windows\Fonts\FiraCode-VariableFont_wght.ttf")
+```
+3. Make sure add_custom_fonts is set to True and change the path in custom_font to the path of your font. (The code does not support custom font path. IT MUST BE INSTALLED ON YOUR SYSTEM)
+4. If you have an error Font is not found, you can try to delete the file named ```fontlist-vXXX.json``` in the folder ```C:\Users\<your_user>\.matplotlib```. This will force matplotlib to recreate the font cache.
