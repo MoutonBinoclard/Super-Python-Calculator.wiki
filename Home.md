@@ -1,3 +1,6 @@
+![Banner WIKI](assets/wiki_home.png)
+
+
 ## Welcome to the SPC wiki
 This is wher you will find the information you'll need to use the Super Python Calculator.  
 On your right, can see multiple categories, just click on the one you want to learn more about.
