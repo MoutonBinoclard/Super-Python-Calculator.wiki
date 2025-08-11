@@ -66,6 +66,7 @@ The color is in the hex format, here is how it works:
 - So this background color is a lot or red, a bit of green and a lot of blue, it's PINK !
 
 But don't worry, this was just for the culture, to search for a color, you can use any color picker, [like this one](https://g.co/kgs/PXDN8tz)
+### Oh and if you want transparent, juste type "none"
 
 ## Use the color scheme of your choice
 Now that you created your own CS (Or you just one to use an existing one), you need to tell SPC to use it. How the hell do you do that ? Well it's easy ! First locate this line in the SPC.py file:
