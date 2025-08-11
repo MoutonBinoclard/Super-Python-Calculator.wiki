@@ -19,7 +19,6 @@ I will now tell you, in a CS, what terms correspond to what element !
 | legend_border_color | Border of the legend that shows the color for each round |
 | legend_text_color | Text in the legend |
 | gradient_colors | Define the gradient for the score graph |
-| chosen_number | NOT USED ANYMORE (it was for the number of interpolation for defining the gradient) |
 | &nbsp; | &nbsp; |
 | x_label_color | Names on the x-axis |
 | y_label_color | Points on the y_axis |
@@ -69,20 +68,5 @@ But don't worry, this was just for the culture, to search for a color, you can u
 ### Oh and if you want transparent, juste type "none"
 
 ## Use the color scheme of your choice
-Now that you created your own CS (Or you just one to use an existing one), you need to tell SPC to use it. How the hell do you do that ? Well it's easy ! First locate this line in the SPC.py file:
-```python
-'CHANGE THE STYLE'
 
-# You can change the colors of the graph by modifying the values in the file "SPC_colors_config.json".
-color_scheme = "SPC_color_schemes/pvp_arena_solo.json"
-```
-Here you need to change the name of the file to the one you created (or the one you want to use). So here, instead of
-```python
-color_scheme = "SPC_color_schemes/pvp_arena_solo.json"
-```
-you can put:
-```python
-color_scheme = "SPC_color_schemes/my_own_color_scheme.json"
-```
-
-And now you can run SPC and it will use your color scheme !
+Now that you created your own CS (Or you just one to use an existing one), you need to tell SPC to use it. How the hell do you do that ? Well it's easy ! You just need to open the settings editor and then select the CS you want to use in the dropdown menu.

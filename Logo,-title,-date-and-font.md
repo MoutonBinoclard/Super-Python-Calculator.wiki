@@ -1,4 +1,5 @@
 Hey I'll tell you how to add various info and element on the exported files.
+NOT USED ANYMORE
 
 ## Add a logo
 To add a logo, first, create a png file with the logo you want to add. Then you'll need to add it in the "SPC_logo" folder. You can find this folder in the SPC directory.  
