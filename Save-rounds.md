@@ -14,6 +14,8 @@ This page is dedicated on how to get the rounds of a game. And load it in SPC. A
 
 With these information, the calculator can generate a leaderboard.
 
+In the program folder, a round is a txt file, like 01.txt
+
 ## Launch the programm
 - First, you need to locate save_rounds.exe and launch it
 - You should normally have a pop-up saying it is running while also showing you the shortcut you need to use (Default one is ctrl + m)
