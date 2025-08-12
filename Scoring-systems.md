@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/spc_sc.png" alt="SPC Logo" width="200"/>
+</p>
+
 ## What is a scoring system ?
 A scoring system is the function that tell how the placement and the kills awards points. It can be anything from a function to the value associated for a certain placement 
 
@@ -20,7 +24,18 @@ And for the points awarded for kill, it can be something like this :
 
 The goal of this page is to let you learn how you can create and use one
 
-## How to create a new one
+## Method 1, use scoring_creator.exe (limited)
+
+### Set a name and a description
+After launching the program, you can load an existent scoring, or create a new one from scratch. After don't forget to add/edit a name and add the description
+
+### Add points for placement
+You can now create placement section that awards a number of points if your placement match. Just create an interval, and set the number of points
+
+### Set the number of points per kill and for the masterkill
+Masterkill is given for the one with the most kill in a round
+
+## Method 2, directly create a scoring by typing manually
 Each scoring system are stored in a python file in the "SPC_scoring" folder. If you want to create a new one, you can copy one of the existing one and modify it or you can go crazy and start from scratch.  
 &nbsp;  
 Each scoring system must contain the following functions:
@@ -51,7 +66,7 @@ This line is to ignore banned, absents or spectators players.
 &nbsp;
 Now we will explain how to create each function more in detail.
 
-## Kill points function
+### Kill points function
 
 A kill function define how kills award points
 It can be linear :
@@ -100,7 +115,7 @@ Btw, this one is really dumb... Using an exponential for kills, REALLY ???
 
 Anyway, I think there is enough example to make a great kill function here.
 
-## Placement points function
+### Placement points function
 And after the kills function, we need to talk about the placement points ! This one is pretty easy since it's very similar to a kill_points function.  
 
 So instead of explaining how python works, check this by yourself, I'll give some exemples of what works and give basic structures.
@@ -139,7 +154,7 @@ def placement_points(placement, kills, total_players)
 ```
 Here last gain 0 point, and for each rank passed, you gain 2 points
 
-## Masterkill function
+### Masterkill function
 
 The last function to understand is the masterkill one. Simply explain, it's a bonus you can award to player if someone (or more) has the most kill in a game. Here is one exemple
 
@@ -152,28 +167,6 @@ def masterkill(presence_de_masterkill, kills, total_players):
 ```
 In the instance, if you have the masterkill, you gain 3 bonus point
 
-## Choose the scoring system in SPC
 
-Now that you have created a scoring system, you'll need to tell SPC to use it.
-To do that, you need to locate this line in the SPC.py file:
-```python
-'MODIFY THE SCORING SYSTEM'
-
-# To adjust the scoring system, update the function definitions in the Python preset file.
-# When team mode is active, kills represent the total kills achieved by the player's team.
-
-# Type the name of the file containing the scoring system you want to use:
-# (The file must be in the SPC_scoring_presets folder.)
-
-from SPC_scoring.pvp_arena_solo import kill_points, placement_points, masterkill
-```
-And then, you just need to change the name of the file to the one you created.
-Instead of:
-```python
-from SPC_scoring.pvp_arena_solo import kill_points, placement_points, masterkill
-```
-You can put:
-```python
-from SPC_scoring.my_own_scoring_system import kill_points, placement_points, masterkill
-```
-And now, you can run SPC and it will use your scoring system !
+## Enable your scoring
+Launch the settings editor, then select your scoring and save
