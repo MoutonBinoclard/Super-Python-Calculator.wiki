@@ -1,7 +1,16 @@
+<p align="center">
+  <img src="assets/spc_cc.png" alt="SPC Logo" width="200"/>
+</p>
+
 ## What is a color scheme ?
 A color scheme is a file that contains what colors SPC need to use. It can go from the color of the background to the axis on a graph. Color scheme are in the JSON format and are like small dictionnary, each line containing a color for an element. In this wiki page, color scheme will be refered as CS
 
-## Create a new CS
+## Create a new color scheme
+
+### Method 1 : Use the color_creator.exe
+Launch the program, in the colors_scheme directory, load a cs if you want, edit the colors, and save
+
+### Method 2 : Directly edit a file 
 Firstly go to the folder named "SPC_color_schemes", right there you'll see some JSON file, each one containing one color scheme. Now the best thing is to duplicate one, change the name to something you like (and that doesn't contain any space), and then... You can open it and change the colors with whatever you want !
 
 ## Meaning for all the terms
