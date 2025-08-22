@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/spc_pc_v7.png" alt="SPC Logo" width="200"/>
+  <img src="assets/spc_v7.png" alt="SPC Logo" width="200"/>
 </p>
 
 ## Method 1 : Download the lastest realease
