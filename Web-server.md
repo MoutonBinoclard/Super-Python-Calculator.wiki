@@ -1,29 +1,32 @@
-## Run the web server (beta)
-You can now open a web server ! It's very not that great, but hey, at least it's available !
-(You may need to run another instance of python for this to work, and it may not work on all OS)
+<p align="center">
+  <img src="assets/spc_e.png" alt="SPC Logo" width="200"/>
+</p>
 
-## Prerequisites
-- Python 3.8 or higher
-- Flask (pip install flask)
-- Pyngrok (pip install pyngrok)
+## Web Server
+Now, you can simply run a web server, let's see how to do it
 
-## Configure Ngrok
-- Go to [ngrok.com](https://ngrok.com/) and create an account.
-- Grab your auth token (you can find it in [your dashboard](https://dashboard.ngrok.com/get-started/your-authtoken))
-- Open the terminal (in VS Code or CMD) and run the following command:
-```bash
-ngrok config add-authtoken <your_authtoken>
-```
-(replace `<your_authtoken>` with your auth token)
+## Grabbing your Ngrok Auth Token
+First, you need to create an account on [ngrok.com](https://ngrok.com/). After that, you can grab your auth token in your dashboard here : [your dashboard](https://dashboard.ngrok.com/get-started/your-authtoken)
+
+## Add the Token to SPC
+Now open the settings editor, and in the web section, paste your token in the Ngrok Token field. Don't forget to save by clicking the green button
+
+## Change the title of the web page
+You can do this by just changing the title field and saving
 
 ## Start the web server
-In the ```SPC_web``` folder, run the script ```web.py``` with Python directly or VS Code.
+Just launch the web.exe file. Also make sure to run spc.exe after each round saved. This webpage takes the files from the export folder, so if you don't run SPC, the data won't be updated
 
-You should have then a link you can share like this one :
+
+## Share the link
+When you launch the web server, a terminal should open and after a few seconds, you should a link like this one:
 ```bash
 https://f209-2a02-842a-53a0-c201-4981-e082-1b37-b9aa.ngrok-free.app
 ```
 (It's a random link, it will change every time you run the script)
+
+## Close the web server
+You can just close the terminal or press ```CTRL + C``` in the terminal
 
 ## Note
 - If you close the terminal, the server will stop.
